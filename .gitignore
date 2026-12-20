@@ -1,0 +1,10 @@
+*
+!.gitignore
+!/Makefile
+!/README.md
+!/sources/
+!/sources/**/
+!/sources/**/*.c
+!/includes/
+!/includes/**/
+!/includes/**/*.h
